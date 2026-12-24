@@ -110,14 +110,14 @@ class JitRewardedAd {
       LoadingOverlay.hide(context);
       ad?.show();
     };
-    ad?.onAdFailedToLoad = (_, _, message) {
+    ad?.onAdFailedToLoad = (_, __, message) {
       LoadingOverlay.hide(context);
       _adFailedToLoadOrDisplay(viewModel.context, message);
     };
 
-    ad?.onEarnedReward = (_, _, message) =>
-        viewModel.onEarnedReward(viewModel.context);
-    ad?.onAdFailedToShow = (_, _, message) {
+    ad?.onEarnedReward =
+        (_, __, message) => viewModel.onEarnedReward(viewModel.context);
+    ad?.onAdFailedToShow = (_, __, message) {
       LoadingOverlay.hide(context);
       _adFailedToLoadOrDisplay(viewModel.context, message);
     };

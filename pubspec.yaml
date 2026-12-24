@@ -1,19 +1,19 @@
 name: easy_ads_flutter
 description: Easy Ads is a wrapper around famous ad packages which let you integrate ads easily
-version: 26.3.13
+version: 26.3.14
 homepage: https://github.com/nooralibutt/easy-ads
 repository: https://github.com/nooralibutt/easy-ads
 
 environment:
-  sdk: ^3.10.3
-  flutter: ">=1.17.0"
+  sdk: ^3.0.0
+  flutter: ">=3.19.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  google_mobile_ads: ^9.1.0
+  google_mobile_ads: ^9.3.0
   collection: ^1.19.1
-  logger: ^2.7.0
+  logger: ^2.8.0
 
 dev_dependencies:
   flutter_test:
